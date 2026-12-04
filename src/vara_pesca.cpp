@@ -1,3 +1,4 @@
+// src/vara_pesca.cpp
 #include "pesca/vara_pesca.hpp"
 
 #include <iomanip>
@@ -9,14 +10,7 @@ namespace pesca {
 VaraPesca::VaraPesca(std::string modelo, double peso_gramas, double comprimento_m, std::string acao)
     : EquipamentoPesca(std::move(modelo), peso_gramas),
       comprimento_m_(comprimento_m),
-      acao_(std::move(acao)) {
-    ++vivos;
-    ++criados;
-}
-
-VaraPesca::~VaraPesca() {
-    --vivos;
-}
+      acao_(std::move(acao)) {}
 
 std::string VaraPesca::categoria() const {
     return "VARA";

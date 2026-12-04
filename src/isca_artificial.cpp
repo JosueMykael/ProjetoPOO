@@ -1,3 +1,4 @@
+// src/isca_artificial.cpp
 #include "pesca/isca_artificial.hpp"
 
 #include <iomanip>
@@ -9,14 +10,7 @@ namespace pesca {
 IscaArtificial::IscaArtificial(std::string modelo, double peso_gramas, double profundidade_m, std::string trabalho)
     : EquipamentoPesca(std::move(modelo), peso_gramas),
       profundidade_m_(profundidade_m),
-      trabalho_(std::move(trabalho)) {
-    ++vivos;
-    ++criados;
-}
-
-IscaArtificial::~IscaArtificial() {
-    --vivos;
-}
+      trabalho_(std::move(trabalho)) {}
 
 std::string IscaArtificial::categoria() const {
     return "ISCA ARTIFICIAL";

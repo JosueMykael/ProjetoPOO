@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(pesca VERSION 1.0 LANGUAGES CXX)
+project(pesca VERSION 2.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -10,7 +10,8 @@ add_library(pesca_lib
     src/carretilha.cpp
     src/vara_pesca.cpp
     src/isca_artificial.cpp
-    src/caixa_pesca.cpp
+    src/erros_pesca.cpp
+    src/registro_captura.cpp
 )
 
 target_include_directories(pesca_lib
